@@ -122,6 +122,18 @@
         "link": "https://clannad.top",
         "avatar": "https://clannad.top/favicon.png",
         "descr": "Welcome to HZH"
+      },
+      {
+        "name": "海拥",
+        "link": "https://blog.haiyong.site/",
+        "avatar": "https://blog.haiyong.site/img/favicon.png",
+        "descr": "分享前端、Java、Python 技术与网页小游戏"
+      },
+      {
+        "name": "澪小汐",
+        "link": "https://lingxiaoxi.cn/",
+        "avatar": "https://lingxiaoxi.cn/images/tx.png",
+        "descr": "记录技术、生活与思考"
       }
     ]
   },
